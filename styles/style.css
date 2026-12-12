@@ -147,7 +147,7 @@
   color: var(--accent-color, #000);
   font-family: var(--accent-font, fantasy);
   font-size: 14px;
-  line-height: 1.29;
+  line-height: 1;
   background-color: var(--background-color, #fff);
   cursor: pointer;
   transition: box-shadow 0.3s ease;
@@ -184,6 +184,7 @@
 
 .card__like-button {
   inline-size: 130px;
+  min-block-size: 38px;
 }
 
 .card__icon-button {
@@ -191,6 +192,7 @@
   place-items: center;
   border: 2px solid transparent;
   padding: 0;
+  inline-size: 39px;
   block-size: 38px;
   background: transparent;
   cursor: pointer;
@@ -263,6 +265,7 @@
 
 .dialog__button {
   inline-size: 100%;
+  min-block-size: 38px;
   text-transform: uppercase;
 }
 
